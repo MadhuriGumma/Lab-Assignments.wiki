@@ -1,5 +1,5 @@
 1. Naive Bayesian Model: In previous tutorials I have used Random forest and Decision tree Models to predict the images but in this I have used Naive Bayesian model
-Input: Input contains a set of images of Musical instruments with classes as 
+Input: Input contains a set of images of Musical instruments with classes as (folder name is image_classification_lab4)
 a. Flute
 b. Guitar
 c. Piano
@@ -8,7 +8,7 @@ e. Tabla
 f. Trumpet
 g. Veena
 h. Violin
-Output: Confusion matrix and accuracy
+Output: Confusion matrix and accuracy(Output screen shots are provided in output screen shots folder which is in Lab 5 submission folder)
  |=================== Confusion matrix ==========================
 0.0  1.0  0.0  0.0  0.0  0.0  0.0  0.0  
 0.0  3.0  0.0  0.0  0.0  0.0  0.0  0.0  
