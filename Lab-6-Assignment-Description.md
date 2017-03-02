@@ -34,4 +34,3 @@ It almost provides above 90 percent and also specifies all the features or diffe
 
 Input: Image that needs to be tested
 Output: Prediction results(Screenshots are specified in the folder called output screenshots)
-https://github.com/MadhuriGumma/Lab-![Clarifai API output Screenshot](https://github.com/MadhuriGumma/Lab-Assignments/blob/master/Tutorial6_submission/Output%20Screenshots/Output%20CLarifai%20API/output1.jpeg)
