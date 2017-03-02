@@ -33,4 +33,4 @@ This Google API is a trained API which when added into the code helps it to clas
 It almost provides above 90 percent and also specifies all the features or different objects in the image. I have added the API Client ID and Client secret and created a new class called **clarifai class** in the Translate app which contains Login activity. This contains a view called "**PredictImage**" which helps in predicting the image that is given as input and gives output of the accuracy and the first value is the main and dominating object
 
 Input: Image that needs to be tested
-Output: Prediction results(Screenshots are specified in the folder called output screenshots)
+Output: Prediction results of what image it is(Screenshots are specified in the folder called output screenshots)
