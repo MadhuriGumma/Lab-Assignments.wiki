@@ -8,13 +8,23 @@ Linear regression models are often fitted using the least squares approach, but 
 In the code I have used 
 
 Input:Input is a set of independent variables that are called with numphy as:
-trainSalt_x = np.array(list(data["salt"][:rnd_indices]))
-trainSalt_y = np.array(list(data["quality"][:rnd_indices]))
+data = pandas.read_csv("WWWusage.csv", header=0,delimiter=',')
+rnd_indices = 100
+traindata_time = np.array(list(data["time"][:rnd_indices]))
+traindata2_internetusage = np.array(list(data["WWWusage"][:rnd_indices]))
 
 and
 Test data as below:
-testSalt_x = np.array(list(data["salt"][rnd_indices:]))
-testSalt_y = np.array(list(data["salt"][rnd_indices:]))
+testdata_time = np.array(list(data["time"][rnd_indices:]))
+testdata2_internetusage = np.array(list(data["WWWusage"][rnd_indices:]))
+
 
 Output is a plot that:
-output is a plot depicting the X and Y variables in linear regression
+output is a plot depicting the X and Y variables in linear regression which is in the folder Lab7 linear regression also the training and testing cost
+
+-1.61875 0.353716
+Optimization Finished!
+Training cost= 1545.59 W= 1.87642 b= 19.7733 
+
+Testing cost= 0.0
+Absolute square loss difference: 1545.59
