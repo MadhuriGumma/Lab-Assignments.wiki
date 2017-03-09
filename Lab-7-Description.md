@@ -17,3 +17,4 @@ testSalt_x = np.array(list(data["salt"][rnd_indices:]))
 testSalt_y = np.array(list(data["salt"][rnd_indices:]))
 
 Output is a plot that:
+output is a plot depicting the X and Y variables in linear regression
