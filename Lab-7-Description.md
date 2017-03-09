@@ -8,7 +8,7 @@ Linear regression models are often fitted using the least squares approach, but 
 In the code I have used 
 
 Input:Input is a set of independent variables that are called with numphy as:
-data = pandas.read_csv("WWWusage.csv", header=0,delimiter=',')
+data = pandas.read_csv("WWWusage.csv", header=0,delimiter=',')//The data is about the internet usage per minute
 rnd_indices = 100
 traindata_time = np.array(list(data["time"][:rnd_indices]))
 traindata2_internetusage = np.array(list(data["WWWusage"][:rnd_indices]))
