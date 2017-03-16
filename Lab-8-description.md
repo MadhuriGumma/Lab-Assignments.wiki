@@ -22,3 +22,28 @@ String code = readRawTextFile(resId);
 
 which takes cube parameters and renders in 3D view along with Audio engine
 
+Softmax regression: It is used in deep learning which gives loss function that tells how near it is to the correct label
+It maps the labels to image. It gives max accuracy compared to linear regression
+Input : Input is MNIST data
+Output:
+W:0
+b:0
+W:0
+b:0
+[array([[ 0.,  0.,  0., ...,  0.,  0.,  0.],
+       [ 0.,  0.,  0., ...,  0.,  0.,  0.],
+       [ 0.,  0.,  0., ...,  0.,  0.,  0.],
+       ..., 
+       [ 0.,  0.,  0., ...,  0.,  0.,  0.],
+       [ 0.,  0.,  0., ...,  0.,  0.,  0.],
+       [ 0.,  0.,  0., ...,  0.,  0.,  0.]], dtype=float32), array([-0.12083826,  0.34613648, -0.06554206, -0.10853149,  0.15052801,
+        0.35588327,  0.03467567,  0.29244319, -0.73854357, -0.14621109], dtype=float32), array([[ 0.,  0.,  0., ...,  0.,  0.,  0.],
+       [ 0.,  0.,  0., ...,  0.,  0.,  0.],
+       [ 0.,  0.,  0., ...,  0.,  0.,  0.],
+       ..., 
+       [ 0.,  0.,  0., ...,  0.,  0.,  0.],
+       [ 0.,  0.,  0., ...,  0.,  0.,  0.],
+       [ 0.,  0.,  0., ...,  0.,  0.,  0.]], dtype=float32), array([-0.12083826,  0.34613648, -0.06554206, -0.10853149,  0.15052801,
+        0.35588327,  0.03467567,  0.29244319, -0.73854357, -0.14621109], dtype=float32)]
+0.9066
+
