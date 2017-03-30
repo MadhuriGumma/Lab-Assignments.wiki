@@ -10,7 +10,7 @@ Cross entropy: The most common measure of error is called mean squared error. Ho
 
 Visualization and accuracy graph also reported in the tensor flow
 
-Google conversational api:
+Google cardboard APP:
 
 created the crossing intent
 
