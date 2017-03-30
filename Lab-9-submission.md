@@ -1,4 +1,4 @@
-Image recognition. Convolution neural networks (CNN) consist of multiple layers of receptive fields. These are small [clarification needed] neuron collections which process portions of the input image.
+Image recognition. Convolution neural networks (CNN) consist of multiple layers of receptive fields. These are small neuron collections which process portions of the input image.
 
 Data_set: Took the data from the Caltech 101 my data having the two folders it contains the train and test data. each folder has the motorcycles_sides and airplanes_side and car_markus. I took up to 100 images in the train folder for each category and 1o images in the test folder My project has two convolution and two pooling layers The pooling layer, is used to reduce the spatial dimensions, but not depth, on a convolution neural network, model, basically this is what you gain:
 
